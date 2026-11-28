@@ -1,5 +1,5 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
-  <file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/resourceMonitor/78cb3cd10ffe9c950b13a796e8942867d4c20a4d/readme.md">
+  <file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/resourceMonitor/76d9ff71dad8b6715e0e569c5eca94865e6e8dc3/readme.md">
     <skeleton>
 # $(ID:4566d44d-44e5-4bf8-87b8-f29d4ecaaa03)
 
@@ -11,7 +11,9 @@ $(ID:4ba3b2ea-5e7e-4236-9e69-d99ce0e70168)
 
 $(ID:756f97fb-9153-48a2-83ca-6bc45c455fa1)
 
-* $(ID:7a14519c-52df-45b5-ab07-996d279b352f)
+* $(ID:395db72b-8f9d-47c1-bf4f-1e90480a3086)
+	* $(ID:4ef0636d-3d74-45da-91bc-ecb969978201)
+	* $(ID:a9786faf-0802-4175-bba8-ee88064789de)
 
 $(ID:6dce0d2e-0d7f-4831-94d3-e1ca82992dd0)
 
@@ -25,13 +27,13 @@ $(ID:6dce0d2e-0d7f-4831-94d3-e1ca82992dd0)
 * $(ID:efa513cd-d061-4b49-a66c-97ec5140a91d)
 * $(ID:956ebd51-65d0-4420-bfe0-e480e0d3b8ec)
 
-$(ID:43886553-d404-4fa1-88d3-1d9147b2463c)
+$(ID:f96aebdd-7841-4cdd-b3ac-7f420a488d07)
 
 ## $(ID:cf9d1f4c-49a9-44c6-b161-ecfd913e64f6)
 
 $(ID:6afdbb36-1fa8-4498-99e0-3af26ac88091)
 
-* $(ID:be5a90cc-97c4-4f1d-a612-7cdea631f49a)
+* $(ID:cc570713-0d41-4ec2-89c7-fb817ee92471)
 * $(ID:70ea07e4-d172-4dc7-aa11-970495a5c25e)
 * $(ID:f30cb84e-93b4-4c9e-b1e7-ea10a41b7434)
 * $(ID:e7463f56-ef68-4bc5-b6de-b4a53feff8e7)
@@ -42,8 +44,9 @@ $(ID:6afdbb36-1fa8-4498-99e0-3af26ac88091)
 
 ## $(ID:dcf75d56-99c1-49fd-be04-98b32d24cc3d)
 
-$(ID:e528f8b1-3f40-46a0-affe-9488a3625d8f)
+$(ID:e9327550-14bc-4db7-a3f6-4a49af3979bd)
 
+* $(ID:5513ab24-019f-4b5a-9243-173637056e07)
 * $(ID:fcb20d26-f3e4-4087-9f64-d60e46d28ed7)
 * $(ID:095a4fbe-65eb-434e-874e-eb71c32c9394)
 * $(ID:ac429264-33c3-40e3-a5c5-413bdcad2c0c)
@@ -101,19 +104,39 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <target>所有命令都支持手动朗读模式。</target>
       </segment>
     </unit>
-    <unit id="7a14519c-52df-45b5-ab07-996d279b352f">
+    <unit id="395db72b-8f9d-47c1-bf4f-1e90480a3086">
       <notes>
         <note appliesTo="source">line: 12</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="final">
-        <source>NVDA+Shift+E: enters the Resource Monitor command layer.</source>
-        <target>NVDA+Shift+E：进入资源监控器命令层。</target>
+      <segment state="initial">
+        <source>NVDA+Shift+E: enters the Resource Monitor command layer. There are two modes:</source>
+        <target>NVDA+Shift+E: enters the Resource Monitor command layer. There are two modes:</target>
+      </segment>
+    </unit>
+    <unit id="4ef0636d-3d74-45da-91bc-ecb969978201">
+      <notes>
+        <note appliesTo="source">line: 13</note>
+        <note appliesTo="source">prefix: 	* </note>
+      </notes>
+      <segment state="initial">
+        <source>Lock: pressing the layer entry command once will keep the layer mode active until the Escape key or a key not defined in the layer mode (see below) is pressed. Keys not defined in the layer mode will be passed to the application.</source>
+        <target>Lock: pressing the layer entry command once will keep the layer mode active until the Escape key or a key not defined in the layer mode (see below) is pressed. Keys not defined in the layer mode will be passed to the application.</target>
+      </segment>
+    </unit>
+    <unit id="a9786faf-0802-4175-bba8-ee88064789de">
+      <notes>
+        <note appliesTo="source">line: 14</note>
+        <note appliesTo="source">prefix: 	* </note>
+      </notes>
+      <segment state="initial">
+        <source>Report: performing a resource usage info command will announce the information and exit the layer mode. Press the layer entry command repeatedly to lock the layer mode.</source>
+        <target>Report: performing a resource usage info command will announce the information and exit the layer mode. Press the layer entry command repeatedly to lock the layer mode.</target>
       </segment>
     </unit>
     <unit id="6dce0d2e-0d7f-4831-94d3-e1ca82992dd0">
       <notes>
-        <note appliesTo="source">line: 14</note>
+        <note appliesTo="source">line: 16</note>
       </notes>
       <segment state="final">
         <source>The following layer commands are available to obtain individual resource usage information:</source>
@@ -122,7 +145,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="724d95e3-5857-4026-9261-f589d39c1f2d">
       <notes>
-        <note appliesTo="source">line: 16</note>
+        <note appliesTo="source">line: 18</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -132,7 +155,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="eb490626-6f38-4c38-96ab-93f36a15904e">
       <notes>
-        <note appliesTo="source">line: 17</note>
+        <note appliesTo="source">line: 19</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -142,7 +165,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="6a1d0814-35cd-4b50-9120-c365ba32969a">
       <notes>
-        <note appliesTo="source">line: 18</note>
+        <note appliesTo="source">line: 20</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -152,7 +175,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="50e4fc57-a99c-4a60-9274-466289eb29f2">
       <notes>
-        <note appliesTo="source">line: 19</note>
+        <note appliesTo="source">line: 21</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -162,7 +185,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="6e5f3724-bb06-45d7-81d4-895793cc1923">
       <notes>
-        <note appliesTo="source">line: 20</note>
+        <note appliesTo="source">line: 22</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -172,7 +195,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="65ee58db-5459-4cb4-a4e6-6fb495d6e4eb">
       <notes>
-        <note appliesTo="source">line: 21</note>
+        <note appliesTo="source">line: 23</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -182,7 +205,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="3398c766-51e9-4613-9d15-74015e1a0bf7">
       <notes>
-        <note appliesTo="source">line: 22</note>
+        <note appliesTo="source">line: 24</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -192,7 +215,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="efa513cd-d061-4b49-a66c-97ec5140a91d">
       <notes>
-        <note appliesTo="source">line: 23</note>
+        <note appliesTo="source">line: 25</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -202,7 +225,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="956ebd51-65d0-4420-bfe0-e480e0d3b8ec">
       <notes>
-        <note appliesTo="source">line: 24</note>
+        <note appliesTo="source">line: 26</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -210,18 +233,18 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <target>W：无线网络信息（网络名称（SSID）、信号强度、安全类型，如果没有可用网络则提示无 SSID）</target>
       </segment>
     </unit>
-    <unit id="43886553-d404-4fa1-88d3-1d9147b2463c">
+    <unit id="f96aebdd-7841-4cdd-b3ac-7f420a488d07">
       <notes>
-        <note appliesTo="source">line: 26</note>
+        <note appliesTo="source">line: 28</note>
       </notes>
-      <segment state="final">
-        <source>Resource commands keep the layer active so they can be repeated. Press Escape to exit the layer; an unmapped key exits and is passed through the active application. You can also assign shortcuts to announce individual resource information without entering the layer first (go to NvDA menu/Preferences/Input gestures to assign custom commands).</source>
-        <target>资源命令会使命令层保持激活状态，以便重复执行。按 Esc 退出命令层；未分配的按键会退出命令层并被传递给当前活动的应用程序。您还可分配快捷键来直接读出单个资源信息，而无需先进入命令层（前往 NVDA 菜单 &gt; 选项 &gt; 按键与手势来分配自定义快捷键）。</target>
+      <segment state="initial">
+        <source>You can also assign shortcuts to announce individual resource information without entering the layer first (go to NvDA menu/Preferences/Input gestures to assign custom commands).</source>
+        <target>You can also assign shortcuts to announce individual resource information without entering the layer first (go to NvDA menu/Preferences/Input gestures to assign custom commands).</target>
       </segment>
     </unit>
     <unit id="cf9d1f4c-49a9-44c6-b161-ecfd913e64f6">
       <notes>
-        <note appliesTo="source">line: 28</note>
+        <note appliesTo="source">line: 30</note>
         <note appliesTo="source">prefix: ## </note>
       </notes>
       <segment state="final">
@@ -231,26 +254,26 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="6afdbb36-1fa8-4498-99e0-3af26ac88091">
       <notes>
-        <note appliesTo="source">line: 30</note>
+        <note appliesTo="source">line: 32</note>
       </notes>
       <segment state="final">
         <source>This add-on does not replace task manager and other system information programs for Windows. Also note the following:</source>
         <target>此插件不替换 Windows 的任务管理器和其他系统信息程序。另请注意以下事项：</target>
       </segment>
     </unit>
-    <unit id="be5a90cc-97c4-4f1d-a612-7cdea631f49a">
+    <unit id="cc570713-0d41-4ec2-89c7-fb817ee92471">
       <notes>
-        <note appliesTo="source">line: 32</note>
+        <note appliesTo="source">line: 34</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="final">
-        <source>Pressing resource commands twice will copy resource usage information to the clipboard.</source>
-        <target>Pressing resource commands twice will copy resource usage information to the clipboard.</target>
+      <segment state="initial">
+        <source>Pressing resource commands twice or Control+NVDA+X will copy resource usage information to the clipboard (pressing Control+NVDA+X copies the last spoken resource information).</source>
+        <target>Pressing resource commands twice or Control+NVDA+X will copy resource usage information to the clipboard (pressing Control+NVDA+X copies the last spoken resource information).</target>
       </segment>
     </unit>
     <unit id="70ea07e4-d172-4dc7-aa11-970495a5c25e">
       <notes>
-        <note appliesTo="source">line: 33</note>
+        <note appliesTo="source">line: 35</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -260,7 +283,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="f30cb84e-93b4-4c9e-b1e7-ea10a41b7434">
       <notes>
-        <note appliesTo="source">line: 34</note>
+        <note appliesTo="source">line: 36</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -270,7 +293,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="e7463f56-ef68-4bc5-b6de-b4a53feff8e7">
       <notes>
-        <note appliesTo="source">line: 35</note>
+        <note appliesTo="source">line: 37</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -280,7 +303,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="11a1d3d4-a8d8-4fa9-9abc-546aaed0be41">
       <notes>
-        <note appliesTo="source">line: 36</note>
+        <note appliesTo="source">line: 38</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -290,7 +313,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="843f5230-c7a3-47e4-94f9-e20d98046a36">
       <notes>
-        <note appliesTo="source">line: 37</note>
+        <note appliesTo="source">line: 39</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -300,7 +323,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="cb5afef8-535b-45b2-bc60-64b07663bed7">
       <notes>
-        <note appliesTo="source">line: 38</note>
+        <note appliesTo="source">line: 40</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -310,7 +333,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="2526a96e-9263-4d2b-acf3-adf0ebf773e0">
       <notes>
-        <note appliesTo="source">line: 39</note>
+        <note appliesTo="source">line: 41</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -320,7 +343,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="dcf75d56-99c1-49fd-be04-98b32d24cc3d">
       <notes>
-        <note appliesTo="source">line: 41</note>
+        <note appliesTo="source">line: 43</note>
         <note appliesTo="source">prefix: ## </note>
       </notes>
       <segment state="final">
@@ -328,18 +351,28 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <target>设置</target>
       </segment>
     </unit>
-    <unit id="e528f8b1-3f40-46a0-affe-9488a3625d8f">
+    <unit id="e9327550-14bc-4db7-a3f6-4a49af3979bd">
       <notes>
-        <note appliesTo="source">line: 43</note>
+        <note appliesTo="source">line: 45</note>
       </notes>
-      <segment state="final">
-        <source>You can configure the following resource usage reporting options from NVDA settings screen under Resource Monitor category:</source>
-        <target>您可在 NVDA 设置对话框的“资源监控器”类别配置朗读以下资源使用情况的选项：</target>
+      <segment state="initial">
+        <source>You can configure the following settings from NVDA settings screen under Resource Monitor category:</source>
+        <target>You can configure the following settings from NVDA settings screen under Resource Monitor category:</target>
+      </segment>
+    </unit>
+    <unit id="5513ab24-019f-4b5a-9243-173637056e07">
+      <notes>
+        <note appliesTo="source">line: 47</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>Enter resource monitor layer when layer command is performed: select between once (default, lock the layer mode) or repeatedly (pressing once will anounce resource info once, press repeatedly to lock the layer mode).</source>
+        <target>Enter resource monitor layer when layer command is performed: select between once (default, lock the layer mode) or repeatedly (pressing once will anounce resource info once, press repeatedly to lock the layer mode).</target>
       </segment>
     </unit>
     <unit id="fcb20d26-f3e4-4087-9f64-d60e46d28ed7">
       <notes>
-        <note appliesTo="source">line: 45</note>
+        <note appliesTo="source">line: 48</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -349,7 +382,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="095a4fbe-65eb-434e-874e-eb71c32c9394">
       <notes>
-        <note appliesTo="source">line: 46</note>
+        <note appliesTo="source">line: 49</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="final">
@@ -359,7 +392,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="ac429264-33c3-40e3-a5c5-413bdcad2c0c">
       <notes>
-        <note appliesTo="source">line: 47</note>
+        <note appliesTo="source">line: 50</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
       <segment state="initial">
@@ -369,7 +402,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="cede3681-25e1-4335-adad-b188883c418e">
       <notes>
-        <note appliesTo="source">line: 49</note>
+        <note appliesTo="source">line: 52</note>
       </notes>
       <segment state="final">
         <source>For a list of changes made between each add-on releases, refer to [changelogs for add-on releases][1] document.</source>
@@ -378,7 +411,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
     </unit>
     <unit id="32d59eb2-cc6d-4498-8a04-ed6e06dbe82e">
       <notes>
-        <note appliesTo="source">line: 51</note>
+        <note appliesTo="source">line: 54</note>
       </notes>
       <segment state="final">
         <source>[1]: https://github.com/kefaslungu/resourceMonitor/blob/main/changes.md</source>
