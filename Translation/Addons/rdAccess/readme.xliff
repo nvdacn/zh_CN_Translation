@@ -1,5 +1,5 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
-  <file id="readme.md" original="https://raw.githubusercontent.com/LeonarddeR/rdAccess/c30905426c73e8d698b5277c7e9f07b243092d8e/readme.md">
+  <file id="readme.md" original="https://raw.githubusercontent.com/LeonarddeR/rdAccess/728c5312586b9e081b8daafcd2a0669856ce4642/readme.md">
     <skeleton>
 # $(ID:95048d11-137d-4361-9ecf-3b4fbc7a1b09)
 
@@ -469,9 +469,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 26</note>
         <note appliesTo="source">prefix: ### </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Version 2.1</source>
-        <target>Version 2.1</target>
+        <target>2.1 版</target>
       </segment>
     </unit>
     <unit id="d220f091-0f8c-48fc-9e8c-39283b1804fd">
@@ -479,9 +479,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 28</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Speech coming from the remote system now follows the speech mode of NVDA on the client. For example, when speech is off on the client, the remote system no longer speaks. In on-demand mode, remote speech is only spoken while the remote session has focus. With the new client option "Incoming speech follows local speech mode", you can make on-demand mode silent, or restore the previous behavior.</source>
-        <target>Speech coming from the remote system now follows the speech mode of NVDA on the client. For example, when speech is off on the client, the remote system no longer speaks. In on-demand mode, remote speech is only spoken while the remote session has focus. With the new client option "Incoming speech follows local speech mode", you can make on-demand mode silent, or restore the previous behavior.</target>
+        <target>来自远程系统的语音会遵循客户端的 NVDA 语音模式。例如，当客户端的语音模式为不朗读时，远程系统也不再朗读。在手动朗读模式下，远程语音仅在远程会话获得焦点时朗读。通过新的客户端选项“传入语音遵循本地语音模式”，您可将手动朗读模式设为不朗读或恢复以前的行为。</target>
       </segment>
     </unit>
     <unit id="2dd55e52-54ea-4f64-b80a-ec25532e3e0e">
@@ -489,9 +489,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 29</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Updated translations.</source>
-        <target>Updated translations.</target>
+        <target>更新翻译。</target>
       </segment>
     </unit>
     <unit id="421c358b-14ee-4281-bd24-4944d7bdebe9">
@@ -1695,27 +1695,27 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 219</note>
         <note appliesTo="source">prefix: ### </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Incoming Speech Follows Local Speech Mode</source>
-        <target>Incoming Speech Follows Local Speech Mode</target>
+        <target>传入语音遵循本地语音模式</target>
       </segment>
     </unit>
     <unit id="2d55d87a-13f7-4b0a-8c0c-2a0cf7e1323f">
       <notes>
         <note appliesTo="source">line: 221</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>This client option controls whether speech coming from the remote system follows the speech mode of NVDA on the client.</source>
-        <target>This client option controls whether speech coming from the remote system follows the speech mode of NVDA on the client.</target>
+        <target>此客户端选项控制来自远程系统的语音是否遵循客户端的 NVDA 语音模式。</target>
       </segment>
     </unit>
     <unit id="fec76019-817c-4502-8f92-3a548dd8e85a">
       <notes>
         <note appliesTo="source">line: 222</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>You can choose between:</source>
-        <target>You can choose between:</target>
+        <target>您可选择：</target>
       </segment>
     </unit>
     <unit id="e6c792e4-2a8f-45aa-b6f8-cb72faf08b08">
@@ -1723,9 +1723,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 224</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>No: remote speech is spoken in every speech mode on the client.</source>
-        <target>No: remote speech is spoken in every speech mode on the client.</target>
+        <target>否：远程语音在客户端的所有语音模式下都会被朗读。</target>
       </segment>
     </unit>
     <unit id="e3f82a9c-02d4-4379-abea-4514eeaf1e12">
@@ -1733,9 +1733,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 225</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Yes, on-demand speaks while remote session has focus (default)</source>
-        <target>Yes, on-demand speaks while remote session has focus (default)</target>
+        <target>是，手动朗读模式且远程会话获得焦点时仍朗读（默认）</target>
       </segment>
     </unit>
     <unit id="ec934d17-02cd-4e1a-86d3-2a124f601561">
@@ -1743,18 +1743,18 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 226</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Yes, on-demand is silent</source>
-        <target>Yes, on-demand is silent</target>
+        <target>是，手动朗读模式时不朗读</target>
       </segment>
     </unit>
     <unit id="fad0d7a3-6720-43b7-b9be-08e7420aed9b">
       <notes>
         <note appliesTo="source">line: 228</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>When remote speech follows the speech mode on the client, the speech modes work as follows:</source>
-        <target>When remote speech follows the speech mode on the client, the speech modes work as follows:</target>
+        <target>当远程语音遵循客户端的语音模式时，语音模式的工作方式如下：</target>
       </segment>
     </unit>
     <unit id="5d001b0e-4bca-4a68-9ce5-ee7cba105650">
@@ -1762,9 +1762,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 230</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Talk: remote speech is spoken.</source>
-        <target>Talk: remote speech is spoken.</target>
+        <target>朗读：远程语音会被朗读。</target>
       </segment>
     </unit>
     <unit id="8a5bd9d2-d356-4c49-9112-3eae6484b6d6">
@@ -1772,9 +1772,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 231</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>On-demand: depending on the chosen option, remote speech is only spoken while the remote session has focus, or not at all.</source>
-        <target>On-demand: depending on the chosen option, remote speech is only spoken while the remote session has focus, or not at all.</target>
+        <target>手动朗读：取决于所选选项，远程语音仅在远程会话获得焦点时朗读，或者完全不朗读。</target>
       </segment>
     </unit>
     <unit id="080deaeb-0ff8-4ef2-8ef3-2ba15f7b1a9f">
@@ -1782,9 +1782,9 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 232</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Beeps: NVDA beeps instead of speaking remote speech.</source>
-        <target>Beeps: NVDA beeps instead of speaking remote speech.</target>
+        <target>提示音：NVDA 会发出提示音而非朗读远程语音。</target>
       </segment>
     </unit>
     <unit id="6db60ad4-debf-4e7b-97fd-25089272d7b0">
@@ -1792,45 +1792,45 @@ $(ID:16b3d5ef-4f54-46e0-a5d9-01acbc01bd27)
         <note appliesTo="source">line: 233</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Off: remote speech is not spoken.</source>
-        <target>Off: remote speech is not spoken.</target>
+        <target>不朗读：远程语音不会被朗读。</target>
       </segment>
     </unit>
     <unit id="459ec7bf-1ac5-42a3-bdb9-96a8d1f6396a">
       <notes>
         <note appliesTo="source">line: 235</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Tones and sounds from the remote system play in every speech mode.</source>
-        <target>Tones and sounds from the remote system play in every speech mode.</target>
+        <target>来自远程系统的声音和提示音在所有语音模式下都会播放。</target>
       </segment>
     </unit>
     <unit id="4d34833e-7559-492b-9f99-12f48b5ded73">
       <notes>
         <note appliesTo="source">line: 237</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>The speech mode of NVDA on the server applies as well.</source>
-        <target>The speech mode of NVDA on the server applies as well.</target>
+        <target>服务器上的 NVDA 语音模式也同样适用。</target>
       </segment>
     </unit>
     <unit id="1c7e0ab8-6294-40de-bdf4-e808b6e6f261">
       <notes>
         <note appliesTo="source">line: 238</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Remote speech is only spoken when both speech modes allow it.</source>
-        <target>Remote speech is only spoken when both speech modes allow it.</target>
+        <target>只有当两端语音模式都允许时，远程语音才会被朗读。</target>
       </segment>
     </unit>
     <unit id="f0df5f34-21ac-4e71-9c2e-942fe83176e3">
       <notes>
         <note appliesTo="source">line: 239</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>For example, when speech is set to on-demand on the server and to talk on the client, the remote system only speaks on demand.</source>
-        <target>For example, when speech is set to on-demand on the server and to talk on the client, the remote system only speaks on demand.</target>
+        <target>例如，当服务器上的语音设置为手动朗读，而客户端设置为朗读时，远程系统仅手动朗读。</target>
       </segment>
     </unit>
     <unit id="38547a91-2767-4517-b162-6d86aaf59ad1">
