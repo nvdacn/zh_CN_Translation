@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 13:10+0000\n"
-"PO-Revision-Date: 2026-11-21 10:04+0800\n"
+"PO-Revision-Date: 2026-12-05 15:41+0800\n"
 "Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -16404,15 +16404,10 @@ msgstr "开启黑屏（立即生效）"
 
 #. Translators: Explanation shown when Screen Curtain cannot be used.
 #: gui\settingsDialogs.py:6591
-#, fuzzy
-#| msgctxt "remote"
-#| msgid ""
-#| "Remote Access is unavailable because its required components could not be "
-#| "loaded."
 msgid ""
 "Screen Curtain is unavailable because the Windows Magnification API could "
 "not be initialized."
-msgstr "远程访问不可用，因为无法加载其所需组件。"
+msgstr "黑屏不可用，因为 Windows 放大 API 无法初始化。"
 
 #. Translators: Description for a screen curtain setting to play sounds when enabling/disabling the curtain
 #: gui\settingsDialogs.py:6609
@@ -21588,15 +21583,10 @@ msgstr "{zoomLevel} 倍"
 
 #. Translators: Message when NVDA's Magnifier cannot start because the Windows Magnification API is unavailable.
 #: _magnifier\fullscreenMagnifier.py:84
-#, fuzzy
-#| msgctxt "magnifier"
-#| msgid ""
-#| "Cannot start magnifier. Another magnifier application may already be "
-#| "running."
 msgctxt "magnifier"
 msgid ""
 "Cannot start magnifier because the Windows Magnification API is unavailable."
-msgstr "无法启动放大镜。另一个放大应用可能已在运行。"
+msgstr "无法启动放大镜，因为 Windows 放大 API 不可用。"
 
 #. Translators: Message when NVDA's Magnifier cannot start because another magnifier is already running.
 #: _magnifier\fullscreenMagnifier.py:107
