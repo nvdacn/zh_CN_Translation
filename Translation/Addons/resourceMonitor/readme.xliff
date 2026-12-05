@@ -1,4 +1,4 @@
-<?xml version="1.0"?><xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
   <file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/resourceMonitor/a84239b772fed260238f7db0e3378257ae8ec3e6/readme.md">
     <skeleton>
 # $(ID:4566d44d-44e5-4bf8-87b8-f29d4ecaaa03)
@@ -109,7 +109,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 12</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>NVDA+Shift+E: enters the Resource Monitor command layer. There are two modes:</source>
         <target>NVDA+Shift+E：进入资源监控器命令层。有两种模式：</target>
       </segment>
@@ -119,9 +119,9 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 13</note>
         <note appliesTo="source">prefix: 	* </note>
       </notes>
-      <segment>
+      <segment state="initial">
         <source>Lock (high beep): pressing the layer entry command once will keep the layer mode active until the Escape key or a key not defined in the layer mode (see below) is pressed. Keys not defined in the layer mode will be passed to the application.</source>
-        <target></target>
+        <target>Lock (high beep): pressing the layer entry command once will keep the layer mode active until the Escape key or a key not defined in the layer mode (see below) is pressed. Keys not defined in the layer mode will be passed to the application.</target>
       </segment>
     </unit>
     <unit id="bb6e5a33-a3da-42a6-9bda-03f9756dc39c">
@@ -266,9 +266,9 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 34</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment>
+      <segment state="initial">
         <source>Pressing resource commands twice or Control+NVDA+X will copy resource usage information to the clipboard (pressing Control+NVDA+X copies the last spoken resource information).</source>
-        <target></target>
+        <target>Pressing resource commands twice or Control+NVDA+X will copy resource usage information to the clipboard (pressing Control+NVDA+X copies the last spoken resource information).</target>
       </segment>
     </unit>
     <unit id="70ea07e4-d172-4dc7-aa11-970495a5c25e">
@@ -355,7 +355,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
       <notes>
         <note appliesTo="source">line: 45</note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>You can configure the following settings from NVDA settings screen under Resource Monitor category:</source>
         <target>您可在 NVDA 设置对话框的“资源监控器”类别配置下列设置：</target>
       </segment>
