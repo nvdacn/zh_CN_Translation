@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 22:43+0000\n"
-"PO-Revision-Date: 2026-12-05 15:41+0800\n"
+"PO-Revision-Date: 2026-12-08 15:39+0800\n"
 "Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -1685,17 +1685,13 @@ msgstr ""
 #. for example when running an NVDA installer which is older than the installed copy of NVDA.
 #. This copy of NVDA uses factory defaults, but the configuration file on disk is not changed.
 #: core.py:172
-#, fuzzy
-#| msgid ""
-#| "Your configuration file contains errors. Your configuration has been "
-#| "reset to factory defaults.\n"
-#| "More details about the errors can be found in the log file."
 msgid ""
 "Your configuration file could not be loaded, possibly because it was saved "
 "by a newer version of NVDA. This copy of NVDA is using factory defaults.\n"
 "More details about the errors can be found in the log file."
 msgstr ""
-"您的配置文件包含错误。您的配置已经被重置为默认设置。\n"
+"您的配置文件无法加载，可能是因为该文件由更高版本的 NVDA 保存。此 NVDA 将使用"
+"出厂默认设置。\n"
 "如需了解错误详细信息，请查看日志文件。"
 
 #. Translators: The title of the dialog to tell users that there are errors in the configuration file.
@@ -14015,6 +14011,8 @@ msgid ""
 "This version of NVDA could not load your current configuration. If you "
 "install it, your configuration will be reset to factory defaults."
 msgstr ""
+"此版本的 NVDA 无法加载您当前的配置。如安装此版本，您的配置将被重置为出厂默认"
+"设置。"
 
 #. Translators: The label of a button to proceed with installation,
 #. even though this is not recommended.
