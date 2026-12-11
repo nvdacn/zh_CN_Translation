@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-07 22:43+0000\n"
+"POT-Creation-Date: 2026-12-11 04:14+0000\n"
 "PO-Revision-Date: 2026-12-08 15:39+0800\n"
 "Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
@@ -1744,38 +1744,53 @@ msgstr "匹配大小写(&S)"
 
 #. Translators: message displayed to the user when
 #. searching text and no text is found.
-#: cursorManager.py:313
+#: cursorManager.py:321
 #, python-format
 msgid "text \"%s\" not found"
 msgstr "文本“%s”无法找到"
 
 #. Translators: message dialog title displayed to the user when
 #. searching text and no text is found.
-#: cursorManager.py:316
+#: cursorManager.py:324
 msgid "0 matches"
 msgstr "未找到匹配项"
 
+#. Translators: message displayed to the user when searching previous text occurrence and no text is
+#. found.
+#: cursorManager.py:331
+#, fuzzy
+#| msgid "no previous reference"
+msgid "No previous occurrence"
+msgstr "往上没有引用标记"
+
+#. Translators: message displayed to the user when searching next text occurrence and no text is found.
+#: cursorManager.py:334
+#, fuzzy
+#| msgid "no next reference"
+msgid "No next occurrence"
+msgstr "往下没有引用标记"
+
 #. Translators: Input help message for NVDA's find command.
-#: cursorManager.py:350
+#: cursorManager.py:367
 msgid "find a text string from the current cursor position"
 msgstr "从当前光标处开始查找文本"
 
 #. Translators: Input help message for find next command.
-#: cursorManager.py:355
+#: cursorManager.py:372
 msgid ""
 "find the next occurrence of the previously entered text string from the "
 "current cursor's position"
 msgstr "从光标处向下查找您之前键入的文本"
 
 #. Translators: Input help message for find previous command.
-#: cursorManager.py:373
+#: cursorManager.py:391
 msgid ""
 "find the previous occurrence of the previously entered text string from the "
 "current cursor's position"
 msgstr "从光标处向上查找您之前键入的文本"
 
 #. Translators: a message when navigating by sentence is unavailable in the current document
-#: cursorManager.py:459 NVDAObjects\UIA\wordDocument.py:1127
+#: cursorManager.py:478 NVDAObjects\UIA\wordDocument.py:1127
 msgid "Navigating by sentence not supported in this document"
 msgstr "当前文档不支持句子导航"
 
@@ -1784,7 +1799,7 @@ msgstr "当前文档不支持句子导航"
 #. Translators: The message reported when there is no selection
 #. Translators: When trying to read the documentation but there is no selected autocompletion item in
 #. Eclipse
-#: cursorManager.py:686 globalCommands.py:144 globalCommands.py:441
+#: cursorManager.py:705 globalCommands.py:144 globalCommands.py:441
 #: appModules\eclipse.py:70
 msgid "No selection"
 msgstr "未选择文本"
@@ -4843,82 +4858,82 @@ msgstr "杂项"
 #. if the default key causes problems for the normal locale keyboard layout.
 #. The key must be formatted as described in this article:
 #. http://msdn.microsoft.com/en-us/library/3zb1shc6%28v=vs.84%29.aspx
-#: installer.py:517
+#: installer.py:536
 msgid "CTRL+ALT+N"
 msgstr "CTRL+ALT+N"
 
 #. Translators: A label for a shortcut in start menu and a menu entry in NVDA menu (to go to NVDA website).
-#: installer.py:540
+#: installer.py:559
 msgid "NVDA web site"
 msgstr "NVDA 官方网站"
 
 #. Translators: A label for a shortcut item in start menu to uninstall NVDA from the computer.
-#: installer.py:549
+#: installer.py:568
 msgid "Uninstall NVDA"
 msgstr "卸载 NVDA"
 
 #. Translators: A label for a shortcut item in start menu to open current user's NVDA configuration directory.
-#: installer.py:559
+#: installer.py:578
 msgid "Explore NVDA user configuration directory"
 msgstr "浏览 NVDA 用户配置目录"
 
 #. Translators: The label of the NVDA Documentation menu in the Start Menu.
-#: installer.py:570
+#: installer.py:589
 msgid "Documentation"
 msgstr "文档"
 
 #. Translators: The label of the Start Menu item to open the Commands Quick Reference document.
-#: installer.py:573
+#: installer.py:592
 msgid "Commands Quick Reference"
 msgstr "热键快速参考"
 
 #. Translators: A label for a shortcut in start menu to open NVDA user guide.
-#: installer.py:582
+#: installer.py:601
 msgid "User Guide"
 msgstr "用户指南"
 
 #. Translators: A label for a shortcut in start menu to open NVDA what's new.
-#: installer.py:591
+#: installer.py:610
 msgid "What's new"
 msgstr "更新日志"
 
 #. Translators: A file extension label for NVDA add-on package.
-#: installer.py:733
+#: installer.py:752
 msgid "NVDA add-on package"
 msgstr "NVDA 插件包"
 
 #. Translators: Reported while installing NVDA, when other copies of NVDA are given time to close.
-#: installer.py:1057
+#: installer.py:1076
 msgid "Waiting for other copies of NVDA to close"
 msgstr "正在等待其他 NVDA 实例关闭"
 
 #. Translators: Reported while installing NVDA, when Windows asks the user for administrative permissions.
-#: installer.py:1059
+#: installer.py:1078
 msgid "Gaining administrative permissions"
 msgstr "正在获取管理员权限"
 
 #. Translators: Reported while installing NVDA, when the previous installation is being removed.
-#: installer.py:1061
+#: installer.py:1080
 msgid "Removing previous version"
 msgstr "正在删除旧版本"
 
 #. Translators: Reported while installing NVDA, when the program files are being copied.
-#: installer.py:1063
+#: installer.py:1082
 msgid "Copying files"
 msgstr "正在复制文件"
 
 #. Translators: Reported while installing NVDA, when files of the previous version are being removed.
-#: installer.py:1065
+#: installer.py:1084
 msgid "Removing old files"
 msgstr "正在删除旧文件"
 
 #. Translators: Reported while installing NVDA, when NVDA is being registered with Windows.
-#: installer.py:1067
+#: installer.py:1086
 msgid "Registering NVDA"
 msgstr "正在注册NVDA"
 
 #. Translators: Reported while installing NVDA, when the installation is being finished.
-#: installer.py:1069
+#: installer.py:1088
 msgid "Finishing"
 msgstr "正在完成"
 
@@ -5315,25 +5330,25 @@ msgid "tab"
 msgstr "Tab"
 
 #. Translators: One of the keyboard layouts for NVDA.
-#: keyboardHandler.py:538
+#: keyboardHandler.py:586
 msgid "desktop"
 msgstr "台式机"
 
 #. Translators: One of the keyboard layouts for NVDA.
-#: keyboardHandler.py:540
+#: keyboardHandler.py:588
 msgid "laptop"
 msgstr "笔记本"
 
 #. Translators: Reported for an unknown key press.
 #. %s will be replaced with the key code.
-#: keyboardHandler.py:639
+#: keyboardHandler.py:687
 #, python-format
 msgid "unknown %s"
 msgstr "%s 未知"
 
 #. Translators: a state that denotes a control is currently on
 #. E.g. a switch control.
-#: keyboardHandler.py:788 synthSettingsRing.py:117 controlTypes\state.py:201
+#: keyboardHandler.py:836 synthSettingsRing.py:117 controlTypes\state.py:201
 #: gui\speechDict.py:201
 msgid "on"
 msgstr "开"
@@ -5342,7 +5357,7 @@ msgstr "开"
 #. Translators: An option for progress bar output in the Object Presentation dialog
 #. which disables reporting of progress bars.
 #. See Progress bar output in the Object Presentation Settings section of the User Guide.
-#: keyboardHandler.py:788 synthSettingsRing.py:117 controlTypes\state.py:230
+#: keyboardHandler.py:836 synthSettingsRing.py:117 controlTypes\state.py:230
 #: gui\settingsDialogs.py:2474 gui\speechDict.py:201
 msgid "off"
 msgstr "关"
@@ -5350,13 +5365,13 @@ msgstr "关"
 #. Translators: Used when describing keys on the system keyboard with a particular layout.
 #. %s is replaced with the layout name.
 #. For example, in English, this might produce "laptop keyboard".
-#: keyboardHandler.py:931
+#: keyboardHandler.py:979
 #, python-format
 msgid "%s keyboard"
 msgstr "%s键盘"
 
 #. Translators: Used when describing keys on the system keyboard applying to all layouts.
-#: keyboardHandler.py:936
+#: keyboardHandler.py:984
 msgid "keyboard, all layouts"
 msgstr "键盘，所有布局"
 
@@ -6707,7 +6722,7 @@ msgstr "NVDA 朗读查看器"
 
 #. Translators: The label for a setting in the speech viewer that controls
 #. whether the speech viewer is shown at startup or not.
-#: speechViewer.py:91
+#: speechViewer.py:100
 msgid "&Show Speech Viewer on Startup"
 msgstr "启动时显示朗读查看器(&S)"
 
