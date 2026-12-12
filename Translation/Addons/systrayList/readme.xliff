@@ -1,4 +1,4 @@
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
+<?xml version="1.0"?><xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
   <file id="readme.md" original="https://raw.githubusercontent.com/ragb/systrayList/1688965246279148004e2ed75f14971d54492177/readme.md">
     <skeleton>
 # $(ID:167bcab0-b5b1-4e51-98e9-fc153cbbb8d7)
@@ -101,9 +101,9 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
         <note appliesTo="source">line: 13</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Minimum NVDA version: 2026.1</source>
-        <target>Minimum NVDA version: 2026.1</target>
+        <target>NVDA 版本最低要求：2026.1</target>
       </segment>
     </unit>
     <unit id="ef806f39-1cb1-4757-ba17-b14daa5aced0">
@@ -149,7 +149,7 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
         <note appliesTo="source">line: 22</note>
         <note appliesTo="source">prefix: ### </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>2026.12.06</source>
         <target>2026.12.06</target>
       </segment>
@@ -159,9 +159,9 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
         <note appliesTo="source">line: 24</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. The lists now work the same way on all Windows 11 releases, including 24H2 and 25H2.</source>
-        <target>Fixed the system tray and taskbar lists on Windows 11 26H2, where they could fail to open. The lists now work the same way on all Windows 11 releases, including 24H2 and 25H2.</target>
+        <target>修复了 Windows 11 26H2 版本中系统托盘和任务栏列表可能无法打开的问题。现在，这些列表在所有 Windows 11 版本（包括 24H2 和 25H2）中都能正常工作。</target>
       </segment>
     </unit>
     <unit id="b9427d9c-a156-4b12-a211-4d8160c75d2d">
@@ -169,9 +169,9 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
         <note appliesTo="source">line: 25</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Fixed the error sound when clicking an item in the list.</source>
-        <target>Fixed the error sound when clicking an item in the list.</target>
+        <target>修复了点击列表中的项目时出现的错误提示音。</target>
       </segment>
     </unit>
     <unit id="4be76b07-19d2-43b1-8605-05cf9caf6954">
@@ -179,9 +179,9 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
         <note appliesTo="source">line: 26</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The system tray list no longer includes the Clock and Show desktop buttons.</source>
-        <target>The system tray list no longer includes the Clock and Show desktop buttons.</target>
+        <target>系统托盘列表中不再包含时钟和显示桌面按钮。</target>
       </segment>
     </unit>
     <unit id="17f7a421-9193-460d-a6aa-eeeda02ada75">
@@ -189,9 +189,9 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
         <note appliesTo="source">line: 27</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The lists now say so when there is nothing to show.</source>
-        <target>The lists now say so when there is nothing to show.</target>
+        <target>即使没有任何内容可显示，列表上也会显示提示信息。</target>
       </segment>
     </unit>
     <unit id="f5618a10-050e-4b49-8e00-0569aa46c07d">
@@ -199,9 +199,9 @@ $(ID:e959f2a8-7a6f-4836-8134-20c14643d111)
         <note appliesTo="source">line: 28</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The minimum supported NVDA version is now 2026.1, so the add-on requires Windows 10 or later.</source>
-        <target>The minimum supported NVDA version is now 2026.1, so the add-on requires Windows 10 or later.</target>
+        <target>目前支持的最低 NVDA 版本为 2026.1，因此该插件需要 Windows 10 或更高版本。</target>
       </segment>
     </unit>
     <unit id="5c7148d4-f840-46af-99da-dfbd1c9128b3">
