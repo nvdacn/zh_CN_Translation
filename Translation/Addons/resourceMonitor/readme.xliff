@@ -1,5 +1,5 @@
-<?xml version="1.0"?><xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
-  <file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/resourceMonitor/524d026a52f52c8b40781180687199e67c18a2eb/readme.md">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
+  <file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/resourceMonitor/b5f250186edd2632e2d716ab0ad989184791f834/readme.md">
     <skeleton>
 # $(ID:4566d44d-44e5-4bf8-87b8-f29d4ecaaa03)
 
@@ -122,7 +122,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 13</note>
         <note appliesTo="source">prefix: 	* </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>Lock (high beep): pressing the layer entry command once will keep the layer mode active until the Escape key or a key not defined in the layer mode (see below) is pressed. Keys not defined in the layer mode will be passed to the application.</source>
         <target>锁定（较高提示音）：按一次进入命令层后，将保持命令层激活，直到按下 Esc 或未在命令层中定义的按键（见下文）为止。未在命令层中定义的按键将被传递给应用程序。</target>
       </segment>
@@ -132,7 +132,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 14</note>
         <note appliesTo="source">prefix: 	* </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>Report (low beep): performing a resource usage info command will announce the information and exit the layer mode. Press the layer entry command repeatedly to lock the layer mode.</source>
         <target>朗读（较低提示音）：执行资源使用信息命令将读出信息并退出命令层。重复按进入命令层的按键可锁定命令层。</target>
       </segment>
@@ -181,7 +181,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 21</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>G (unavailable in secure mode): graphics processing unit (GPU) usage and temperature (if available)</source>
         <target>G（安全模式下不可用）：图形处理器（GPU）的使用情况和温度（如有）</target>
       </segment>
@@ -211,7 +211,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 24</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>N: network traffic (receive and send rates for each active network interface)</source>
         <target>N：网络流量（每个活动网络接口的接收和发送速率）</target>
       </segment>
@@ -250,7 +250,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
       <notes>
         <note appliesTo="source">line: 29</note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>You can also assign shortcuts to announce individual resource information without entering the layer first (go to NvDA menu/Preferences/Input gestures to assign custom commands).</source>
         <target>您还可分配快捷键来读出单个资源信息，而无需先进入命令层（前往 NVDA 菜单、选项、按键与手势分配自定义命令）。</target>
       </segment>
@@ -279,7 +279,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 35</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>Pressing resource commands twice or Control+NVDA+X will copy resource usage information to the clipboard (pressing Control+NVDA+X copies the last spoken resource information).</source>
         <target>连续按两次资源命令或按 Ctrl+NVDA+X 将资源使用信息复制到剪贴板（按 Ctrl+NVDA+X 会复制最后朗读的资源信息）。</target>
       </segment>
@@ -319,7 +319,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 39</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>Network traffic is reported in bytes per second and includes local network traffic. The command takes about half a second to report. Pressing another key cancels it.</source>
         <target>网络流量会以字节每秒为单位读出，并包含本地网络流量。该命令大约需要半秒钟。按下其他按键将取消该命令。</target>
       </segment>
@@ -329,7 +329,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 40</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>VPN and virtual interfaces may report traffic that also passes through another interface.</source>
         <target>VPN 和虚拟接口可能会读出也通过其他接口传输的流量。</target>
       </segment>
@@ -349,7 +349,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 42</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>NVDA can report GPU information for all connected GPUs such as multiple GPU setups. GPU temperature is available for Nvidia GPU's.</source>
         <target>NVDA 可读出所有已连接 GPU 的 GPU 信息，例如多 GPU 配置。英伟达 GPU 还可提供 GPU 温度。</target>
       </segment>
@@ -398,7 +398,7 @@ $(ID:32d59eb2-cc6d-4498-8a04-ed6e06dbe82e)
         <note appliesTo="source">line: 50</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="translated">
+      <segment state="final">
         <source>Lock Resource Monitor layer when the layer command is pressed: select between once (default, lock the layer mode) or repeatedly (pressing once will anounce resource info once, press repeatedly to lock the layer mode).</source>
         <target>按下时锁定资源监控器命令层：可选择“一次”（默认，锁定命令层）或“重复”（按一次为朗读模式，重复按下则锁定命令层）。</target>
       </segment>
