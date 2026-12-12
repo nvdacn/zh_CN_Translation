@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-12-07 07:14+0000\n"
-"PO-Revision-Date: 2026-12-07 16:44\n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2026-12-12 16:23+0800\n"
+"Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
@@ -16,31 +16,32 @@ msgstr ""
 "X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: resourceMonitor.pot\n"
 "X-Crowdin-File-ID: 214\n"
+"X-Generator: Poedit 3.10\n"
 
 #. Translators: Network transfer rate in bytes per second (example: 512 bytes per second).
 #: addon\globalPlugins\resourceMonitor\__init__.py:221
 #, python-brace-format
 msgid "{rate} byte per second"
 msgid_plural "{rate} bytes per second"
-msgstr[0] ""
+msgstr[0] "{rate} 字节每秒"
 
 #. Translators: Network transfer rate in scaled byte units (example: 1.50 MB per second).
 #: addon\globalPlugins\resourceMonitor\__init__.py:223
 #, python-brace-format
 msgid "{rate} per second"
-msgstr ""
+msgstr "{rate} 每秒"
 
 #. Translators: Reported when no network interface has traffic during sampling.
 #: addon\globalPlugins\resourceMonitor\__init__.py:246
 msgid "No network traffic."
-msgstr ""
+msgstr "无网络流量。"
 
 #. Translators: Shows receive and send rates for an active network interface
 #. (example: WLAN: receive 1.50 MB per second, send 128.00 KB per second.).
 #: addon\globalPlugins\resourceMonitor\__init__.py:251
 #, python-brace-format
 msgid "{interface}: receive {receiveRate}, send {sendRate}."
-msgstr ""
+msgstr "{interface}：接收 {receiveRate}，发送 {sendRate}。"
 
 #: addon\globalPlugins\resourceMonitor\__init__.py:274
 msgid "No authentication (Open)"
@@ -90,19 +91,19 @@ msgstr "已用 {used}，总大小 {total}，使用率百分之 {percent}"
 #: addon\globalPlugins\resourceMonitor\__init__.py:409
 #, python-brace-format
 msgid "GPU {gpuNumber}"
-msgstr ""
+msgstr "GPU {gpuNumber}"
 
 #. Translators: Names a GPU by its vendor (example: Intel GPU).
 #: addon\globalPlugins\resourceMonitor\__init__.py:412
 #, python-brace-format
 msgid "{vendor} GPU"
-msgstr ""
+msgstr "{vendor} GPU"
 
 #. Translators: Names one of several GPUs from the same vendor (example: NVIDIA GPU 2).
 #: addon\globalPlugins\resourceMonitor\__init__.py:415
 #, python-brace-format
 msgid "{vendor} GPU {gpuNumber}"
-msgstr ""
+msgstr "{vendor} GPU {gpuNumber}"
 
 #. Translators: Category title for Resource Monitor settings in NVDA's settings dialog.
 #. Translators: The gestures category for this add-on in input gestures dialog.
@@ -170,7 +171,7 @@ msgstr "消息和声音"
 #. Translators: Label for a combo box controlling units for memory, disk sizes, and network rates.
 #: addon\globalPlugins\resourceMonitor\__init__.py:481
 msgid "Data unit &notation:"
-msgstr ""
+msgstr "数据单位(&N)："
 
 #. Translators: Traditional binary size notation (example: 1K, 1M, 1G).
 #: addon\globalPlugins\resourceMonitor\__init__.py:484
@@ -277,16 +278,16 @@ msgstr "磁盘 {driveName}（{driveType}）：总大小 {totalSpace}，已用 {u
 #: addon\globalPlugins\resourceMonitor\__init__.py:843
 #: addon\globalPlugins\resourceMonitor\__init__.py:873
 msgid "Unable to get network traffic information."
-msgstr ""
+msgstr "无法获取网络流量信息。"
 
 #: addon\globalPlugins\resourceMonitor\__init__.py:849
 msgid "Presents receive and send rates for active network interfaces. If pressed twice, copies the information to the clipboard."
-msgstr ""
+msgstr "读出活动网络接口的接收和发送速率。连按两次将此信息复制到剪贴板。"
 
 #. Translators: Reported when no network interface is connected, excluding local loopback interfaces.
 #: addon\globalPlugins\resourceMonitor\__init__.py:882
 msgid "No connected network interfaces."
-msgstr ""
+msgstr "没有已连接的网络接口。"
 
 #: addon\globalPlugins\resourceMonitor\__init__.py:895
 #: addon\globalPlugins\resourceMonitor\__init__.py:906
@@ -364,13 +365,13 @@ msgstr "无法获取 GPU 信息。"
 #: addon\globalPlugins\resourceMonitor\__init__.py:1052
 #, python-brace-format
 msgid "{gpuLabel}: usage {usage}%."
-msgstr ""
+msgstr "{gpuLabel}：使用率百分之 {usage}。"
 
 #. Translators: Shows GPU usage and temperature (example: NVIDIA GPU: usage 10%, temp 40 degrees Celsius.)
 #: addon\globalPlugins\resourceMonitor\__init__.py:1060
 #, python-brace-format
 msgid "{gpuLabel}: usage {usage}%, temp {temperature}."
-msgstr ""
+msgstr "{gpuLabel}：使用率百分之 {usage}，温度 {temperature}。"
 
 #: addon\globalPlugins\resourceMonitor\__init__.py:1071
 msgid "Announces GPU usage and temperature. If pressed twice, copies the information to the clipboard."
@@ -389,7 +390,7 @@ msgstr "无法获取 GPU 内存信息。"
 #: addon\globalPlugins\resourceMonitor\__init__.py:1101
 #, python-brace-format
 msgid "{gpuLabel}: {memoryInfo}."
-msgstr ""
+msgstr "{gpuLabel}：{memoryInfo}."
 
 #: addon\globalPlugins\resourceMonitor\__init__.py:1107
 msgid "No GPU data available."
@@ -413,11 +414,11 @@ msgstr "一个易于使用的资源监控器，可以读出 CPU 负载、内存�
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
-msgid "* NVDA 2026.3.2 or later is required.\n"
+msgid ""
+"* NVDA 2026.3.2 or later is required.\n"
 "* Fully transitioned to Resource Monitor layer commands set. As a result, NVDA+Shift+number row commands are removed (individual resource info commands can be assigned from input gestures dialog).\n"
 "* Added a layer commands mode to let NVDA announce resource information and then immediately deactivate the layer. Pressing the layer entry command repeatedly will lock the layer mode as in previous add-on releases.\n"
 "* Added layer entry setting to configure behavior of layer mode locking (default behavior is to lock the layer mode when layer entry command is pressed once).\n"
 "* Added a new command (layer command, N and an unassigned command) to announce network traffic (bytes sent/received) for connected network interfaces (contributed by cary-rowen).\n"
 "* Expanded GPU usage and memory reporting support to include Intel, AMD, and Qualcomm GPUs. Temperature reporting still requires Nvidia GPUs (contributed by hexxbyte)."
 msgstr ""
-
