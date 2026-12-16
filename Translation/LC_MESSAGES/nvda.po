@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 08:23+0000\n"
-"PO-Revision-Date: 2026-12-08 15:39+0800\n"
+"PO-Revision-Date: 2026-12-16 15:35+0800\n"
 "Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -1758,17 +1758,13 @@ msgstr "未找到匹配项"
 #. Translators: message displayed to the user when searching previous text occurrence and no text is
 #. found.
 #: cursorManager.py:331
-#, fuzzy
-#| msgid "no previous reference"
 msgid "No previous occurrence"
-msgstr "往上没有引用标记"
+msgstr "往上没有搜索结果"
 
 #. Translators: message displayed to the user when searching next text occurrence and no text is found.
 #: cursorManager.py:334
-#, fuzzy
-#| msgid "no next reference"
 msgid "No next occurrence"
-msgstr "往下没有引用标记"
+msgstr "往下没有搜索结果"
 
 #. Translators: Input help message for NVDA's find command.
 #: cursorManager.py:367
@@ -2100,28 +2096,19 @@ msgstr "读出应用程序焦点所在行的内容，连按两次逐字朗读，
 
 #. Translators: Input help mode message for read from the beginning of the line up to caret command.
 #: globalCommands.py:345
-#, fuzzy
-#| msgid ""
-#| "Reports the current line under the application cursor. Pressing this key "
-#| "twice will spell the current line. Pressing three times will spell the "
-#| "line using character descriptions."
 msgid ""
 "Reads text from the beginning of the line up to the caret position. Pressing "
 "this key twice spells this text. Pressing three times spells this text using "
 "character descriptions."
-msgstr "读出应用程序焦点所在行的内容，连按两次逐字朗读，连按三次逐字解释。"
+msgstr "从行首朗读到系统光标的所在处，连按两次逐字朗读，连按三次逐字解释。"
 
 #. Translators: Input help mode message for read from the caret to the end of the line command.
 #: globalCommands.py:358
-#, fuzzy
-#| msgid ""
-#| "Reports the text on the Windows clipboard. Pressing twice spells this "
-#| "information. Pressing three times spells it using character descriptions."
 msgid ""
 "Reads text from the caret position to the end of the line. Pressing this key "
 "twice spells this text. Pressing three times spells this text using "
 "character descriptions."
-msgstr "读出 Windows 剪贴板中的文本，连按两次逐字朗读，连按三次逐字解释。"
+msgstr "从系统光标的所在处朗读到行尾，连按两次逐字朗读，连按三次逐字解释。"
 
 #. Translators: Input help mode message for left mouse click command.
 #: globalCommands.py:370
@@ -3176,27 +3163,19 @@ msgstr "读出查看光标的所在行；连按两次逐字朗读；连按三次
 
 #. Translators: Input help mode message for read from the beginning of the line up to review cursor command.
 #: globalCommands.py:2047
-#, fuzzy
-#| msgid ""
-#| "Reports the text on the Windows clipboard. Pressing twice spells this "
-#| "information. Pressing three times spells it using character descriptions."
 msgid ""
 "Reads the text from the beginning of the line up to the review cursor. "
 "Pressing twice spells this text. Pressing three times spells this text using "
 "character descriptions."
-msgstr "读出 Windows 剪贴板中的文本，连按两次逐字朗读，连按三次逐字解释。"
+msgstr "从行首朗读到查看光标的所在处，连按两次逐字朗读，连按三次逐字解释。"
 
 #. Translators: Input help mode message for read from review cursor to the end of the line command.
 #: globalCommands.py:2060
-#, fuzzy
-#| msgid ""
-#| "Reports the text on the Windows clipboard. Pressing twice spells this "
-#| "information. Pressing three times spells it using character descriptions."
 msgid ""
 "Reads the text from the review cursor to the end of the line. Pressing twice "
 "spells this text. Pressing three times spells this text using character "
 "descriptions."
-msgstr "读出 Windows 剪贴板中的文本，连按两次逐字朗读，连按三次逐字解释。"
+msgstr "从查看光标的所在处朗读到行尾，连按两次逐字朗读，连按三次逐字解释。"
 
 #. Translators: Input help mode message for move review cursor to next line command.
 #: globalCommands.py:2073
@@ -16717,16 +16696,6 @@ msgstr "您确定要删除此字典中的所有条目吗？"
 
 #. Translators: The main message for the Welcome dialog when the user starts NVDA for the first time.
 #: gui\startupDialogs.py:36
-#, fuzzy
-#| msgid ""
-#| "Most commands for controlling NVDA require you to hold down the NVDA key "
-#| "while pressing other keys.\n"
-#| "By default, the Insert and numpad Insert keys may both be used as the "
-#| "NVDA key.\n"
-#| "You can also configure NVDA to use the CapsLock as the NVDA key.\n"
-#| "Press NVDA+n at any time to activate the NVDA menu.\n"
-#| "From this menu, you can configure NVDA, get help, and access other NVDA "
-#| "functions."
 msgid ""
 "Most commands for controlling NVDA require you to hold down the NVDA key "
 "while pressing other keys.\n"
@@ -16739,9 +16708,9 @@ msgid ""
 msgstr ""
 "大多数控制 NVDA 的命令要求您在按住 NVDA 键的同时按其他键。\n"
 "默认情况下，主键盘和数字键盘的插入键都可以用作 NVDA 键。\n"
-"您还可以将 NVDA 配置为使用大写锁定键作为 NVDA 键。\n"
+"您还可将 NVDA 配置为使用大写锁定键作为 NVDA 键。\n"
 "随时可按 NVDA+n 激活 NVDA 菜单。\n"
-"从此菜单中，您可以配置 NVDA、获取帮助、访问其他 NVDA 功能。"
+"从此菜单中，您可以配置 NVDA、阅读用户指南、获取帮助、访问其他 NVDA 功能。"
 
 #. Translators: The title of the Welcome dialog when user starts NVDA for the first time.
 #: gui\startupDialogs.py:47
