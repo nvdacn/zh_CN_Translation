@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-17 12:48+0000\n"
+"POT-Creation-Date: 2026-12-18 04:58+0000\n"
 "PO-Revision-Date: 2026-12-16 15:35+0800\n"
 "Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
@@ -11871,7 +11871,7 @@ msgid "tool tip"
 msgstr "工具提示"
 
 #. Translators: Identifies a link in webpage documents.
-#: controlTypes\role.py:249 speech\speech.py:3065
+#: controlTypes\role.py:249
 msgid "link"
 msgstr "链接"
 
@@ -12745,7 +12745,7 @@ msgstr "有公式"
 
 #. Translators: a state that denotes the existance of a comment.
 #. Translators: Reported when text contains a generic comment.
-#: controlTypes\state.py:186 speech\speech.py:3080
+#: controlTypes\state.py:186 speech\speech.py:3083
 msgid "has comment"
 msgstr "有批注"
 
@@ -20721,7 +20721,7 @@ msgid "selection removed"
 msgstr "移除所选"
 
 #. Translators: Speaks current row number (example output: row 3).
-#: speech\speech.py:2122 speech\speech.py:3196
+#: speech\speech.py:2122 speech\speech.py:3199
 #, python-format
 msgid "row %s"
 msgstr "%s 行"
@@ -20733,7 +20733,7 @@ msgid "through {endRow}"
 msgstr "合并到 {endRow} 行"
 
 #. Translators: Speaks current column number (example output: column 3).
-#: speech\speech.py:2142 speech\speech.py:3192
+#: speech\speech.py:2142 speech\speech.py:3195
 #, python-format
 msgid "column %s"
 msgstr "%s 列"
@@ -20808,7 +20808,7 @@ msgid_plural "with %s items"
 msgstr[0] "%s 项"
 
 #. Translators: Indicates end of something (example output: at the end of a list, speaks out of list).
-#: speech\speech.py:2595 speech\speech.py:3065
+#: speech\speech.py:2595 speech\speech.py:3069
 #, python-format
 msgid "out of %s"
 msgstr "%s 离开"
@@ -21109,59 +21109,59 @@ msgid "line spacing %s"
 msgstr "行间距为 %s"
 
 #. Translators: Reported when text contains a draft comment.
-#: speech\speech.py:3074
+#: speech\speech.py:3077
 msgid "has draft comment"
 msgstr "有草稿批注"
 
 #. Translators: Reported when text contains a resolved comment.
-#: speech\speech.py:3077
+#: speech\speech.py:3080
 msgid "has resolved comment"
 msgstr "有已解决的批注"
 
 #. Translators: Reported when text no longer contains a comment.
-#: speech\speech.py:3084
+#: speech\speech.py:3087
 msgid "out of comment"
 msgstr "离开批注"
 
 #. Translators: Reported when text contains a bookmark
-#: speech\speech.py:3092
+#: speech\speech.py:3095
 msgid "bookmark"
 msgstr "书签"
 
 #. Translators: Reported when text no longer contains a bookmark
-#: speech\speech.py:3096
+#: speech\speech.py:3099
 msgid "out of bookmark"
 msgstr "离开书签"
 
 #. Translators: Reported when text contains a spelling error.
-#: speech\speech.py:3108
+#: speech\speech.py:3111
 msgid "spelling error"
 msgstr "拼写错误"
 
 #. Translators: Reported when moving out of text containing a spelling error.
-#: speech\speech.py:3111
+#: speech\speech.py:3114
 msgid "out of spelling error"
 msgstr "离开拼写错误"
 
 #. Translators: Reported when text contains a grammar error.
-#: speech\speech.py:3122
+#: speech\speech.py:3125
 msgid "grammar error"
 msgstr "语法错误"
 
 #. Translators: Reported when moving out of text containing a grammar error.
-#: speech\speech.py:3125
+#: speech\speech.py:3128
 msgid "out of grammar error"
 msgstr "离开语法错误"
 
 #. Translators: Indicates end of a table.
-#: speech\speech.py:3169
+#: speech\speech.py:3172
 msgid "out of table"
 msgstr "离开表格"
 
 #. Translators: Main part of the compound string to report a table
 #. Example: If the reported compound string is "table with 2 columns and 3 rows", {colCountTranslation}
 #. will be replaced by "2 columns" and {rowCountTranslation} by "3 rows"
-#: speech\speech.py:3184
+#: speech\speech.py:3187
 #, python-brace-format
 msgid "table with {columnCountText} and {rowCountText}"
 msgstr "包含 {columnCountText} {rowCountText} 的表格"
