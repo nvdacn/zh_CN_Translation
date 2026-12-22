@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 04:58+0000\n"
+"POT-Creation-Date: 2026-12-22 06:25+0000\n"
 "PO-Revision-Date: 2026-12-16 15:35+0800\n"
 "Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
@@ -1786,7 +1786,7 @@ msgid ""
 msgstr "从光标处向上查找您之前键入的文本"
 
 #. Translators: a message when navigating by sentence is unavailable in the current document
-#: cursorManager.py:478 NVDAObjects\UIA\wordDocument.py:1127
+#: cursorManager.py:478 NVDAObjects\UIA\wordDocument.py:1151
 msgid "Navigating by sentence not supported in this document"
 msgstr "当前文档不支持句子导航"
 
@@ -16650,7 +16650,7 @@ msgstr "字典项目(&D)"
 #. Translators: The label for a column in dictionary entries list used to identify comments for the entry.
 #. Translators: title for Word comment dialog.
 #: gui\speechDict.py:188 NVDAObjects\IAccessible\winword.py:375
-#: NVDAObjects\UIA\wordDocument.py:1176
+#: NVDAObjects\UIA\wordDocument.py:1200
 msgid "Comment"
 msgstr "注释"
 
@@ -17489,14 +17489,14 @@ msgid "&Search:"
 msgstr "搜索(&S)"
 
 #. Translators: Title for message shown prior to installing add-ons when closing the add-on store dialog.
-#: gui\addonStoreGui\controls\storeDialog.py:221
+#: gui\addonStoreGui\controls\storeDialog.py:220
 msgctxt "addonStore"
 msgid "Add-on installation"
 msgstr "插件安装"
 
 #. Translators: Message shown while installing add-ons after closing the add-on store dialog
 #. The placeholder {num} will be replaced with the number of add-ons to be installed
-#: gui\addonStoreGui\controls\storeDialog.py:229
+#: gui\addonStoreGui\controls\storeDialog.py:228
 #, python-brace-format
 msgctxt "addonStore"
 msgid "Installing {num} add-on, please wait."
@@ -17505,7 +17505,7 @@ msgstr[0] "{num} 个插件正在安装，请稍候。"
 
 #. Translators: Message shown prior to installing add-ons when closing the add-on store dialog
 #. The placeholder {num} will be replaced with the number of add-ons to be installed
-#: gui\addonStoreGui\controls\storeDialog.py:240
+#: gui\addonStoreGui\controls\storeDialog.py:239
 #, python-brace-format
 msgctxt "addonStore"
 msgid "Download of {num} add-on in progress, cancel downloading?"
@@ -17514,14 +17514,14 @@ msgstr[0] "{num} 个插件正在下载，要取消下载吗？"
 
 #. Translators: The label of the add-on list in the add-on store; {category} is replaced by the selected
 #. tab's name.
-#: gui\addonStoreGui\controls\storeDialog.py:322
+#: gui\addonStoreGui\controls\storeDialog.py:321
 #, python-brace-format
 msgctxt "addonStore"
 msgid "{category}:"
 msgstr "{category}："
 
 #. Translators: the label for the NVDA add-on package file type in the Choose add-on dialog.
-#: gui\addonStoreGui\controls\storeDialog.py:445
+#: gui\addonStoreGui\controls\storeDialog.py:444
 #, python-brace-format
 msgctxt "addonStore"
 msgid "NVDA Add-on Package (*.{ext})"
@@ -17529,7 +17529,7 @@ msgstr "NVDA 插件包 (*.{ext})"
 
 #. Translators: The message displayed in the dialog that
 #. allows you to choose an add-on package for installation.
-#: gui\addonStoreGui\controls\storeDialog.py:450
+#: gui\addonStoreGui\controls\storeDialog.py:449
 msgctxt "addonStore"
 msgid "Choose Add-on Package File"
 msgstr "选择插件包"
@@ -18449,7 +18449,7 @@ msgid ""
 msgstr "读出系统光标所在的批注文本。连按两次，在浏览模式下显示该信息。"
 
 #. Translators: a message when there is no comment to report in Microsoft Word
-#: NVDAObjects\IAccessible\winword.py:379 NVDAObjects\UIA\wordDocument.py:1180
+#: NVDAObjects\IAccessible\winword.py:379 NVDAObjects\UIA\wordDocument.py:1204
 msgid "No comments"
 msgstr "无批注"
 
@@ -18725,7 +18725,7 @@ msgid "Comment: {comment} by {author} on {date}"
 msgstr "批注： {comment} 由 {author} 创建于 {date}"
 
 #. Translators: a description for a script that reports the comment at the caret.
-#: NVDAObjects\UIA\wordDocument.py:1148
+#: NVDAObjects\UIA\wordDocument.py:1172
 msgid ""
 "Reports the text of the comment where the system caret is located. If "
 "pressed twice, presents the information in a browsable message"
@@ -18733,7 +18733,7 @@ msgstr "读出系统光标所在的批注文本。连按两次，在浏览模式
 
 #. Translators: The message reported in Microsoft Word for document types not supporting setting custom
 #. headers.
-#: NVDAObjects\UIA\wordDocument.py:1188
+#: NVDAObjects\UIA\wordDocument.py:1212
 msgid ""
 "Command not supported in this type of document. The tables have their first "
 "row cells automatically set as column headers."
@@ -18741,7 +18741,7 @@ msgstr "此类文档不支持的命令。表格的第一行单元格将被自动
 
 #. Translators: The message reported in Microsoft Word for document types not supporting setting custom
 #. headers.
-#: NVDAObjects\UIA\wordDocument.py:1199
+#: NVDAObjects\UIA\wordDocument.py:1223
 msgid ""
 "Command not supported in this type of document. The tables have their first "
 "column cells automatically set as row headers."
