@@ -1,4 +1,4 @@
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
+<?xml version="1.0"?><xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
   <file id="readme.md" original="https://raw.githubusercontent.com/LeonarddeR/rdAccess/3be273b6c1fc236543155c23cd36550a0841f4f4/readme.md">
     <skeleton>
 # $(ID:95048d11-137d-4361-9ecf-3b4fbc7a1b09)
@@ -345,9 +345,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 6</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>NVDA compatibility: 2026.3 and later</source>
-        <target>NVDA compatibility: 2026.3 and later</target>
+        <target>NVDA 兼容性：2026.3 及更高版本</target>
       </segment>
     </unit>
     <unit id="d0a5230d-8fe8-41f5-a380-a4d41e6c2f22">
@@ -492,9 +492,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 26</note>
         <note appliesTo="source">prefix: ### </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Version 3.0</source>
-        <target>Version 3.0</target>
+        <target>3.0 版</target>
       </segment>
     </unit>
     <unit id="4398c512-1cfa-45c9-9941-67dbaf0fc930">
@@ -502,9 +502,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 28</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>RDAccess 3.0 no longer works with RDAccess 1.x on the other end of the connection. It still works with RDAccess 2.0 and later. This is in line with [NVDA's removal of pickle](https://github.com/nvaccess/nvda/issues/19744).</source>
-        <target>RDAccess 3.0 no longer works with RDAccess 1.x on the other end of the connection. It still works with RDAccess 2.0 and later. This is in line with [NVDA's removal of pickle](https://github.com/nvaccess/nvda/issues/19744).</target>
+        <target>RDAccess 3.0 不再与连接另一端的 RDAccess 1.x 兼容。仍可与 RDAccess 2.0 及更高版本配合使用。这与 [NVDA 移除 pickle](https://github.com/nvaccess/nvda/issues/19744) 的做法一致。</target>
       </segment>
     </unit>
     <unit id="85bb2b55-5871-4e5f-8fde-129fd63efdf2">
@@ -512,9 +512,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 29</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The minimum compatible NVDA version is now 2026.3. Removed support for earlier versions.</source>
-        <target>The minimum compatible NVDA version is now 2026.3. Removed support for earlier versions.</target>
+        <target>最低兼容的 NVDA 版本现为 2026.3。已移除对更早版本的支持。</target>
       </segment>
     </unit>
     <unit id="aecde94f-100b-4dc7-a680-df773d59917c">
@@ -522,9 +522,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 30</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Braille gestures that address several cells, such as two routing keys pressed together, now reach the server in full.</source>
-        <target>Braille gestures that address several cells, such as two routing keys pressed together, now reach the server in full.</target>
+        <target>涉及多个盲文单元的盲文手势（例如同时按下两个定位键）现在会完整地传递到服务器。</target>
       </segment>
     </unit>
     <unit id="ba17291e-2258-4148-9c7b-4d98f251befd">
@@ -532,9 +532,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 32</note>
         <note appliesTo="source">prefix: ### </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Version 2.1.1</source>
-        <target>Version 2.1.1</target>
+        <target>2.1.1 版</target>
       </segment>
     </unit>
     <unit id="fe351127-f78c-4583-a5e6-2f4ad72399a0">
@@ -542,9 +542,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 34</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Starting with version 3, RDAccess on the client will no longer be compatible with version 1 on the server, and vice versa. This is in line with [NVDA's removal of pickle](https://github.com/nvaccess/nvda/issues/19744). Version 2.x is the only version that is compatible with both protocols.</source>
-        <target>Starting with version 3, RDAccess on the client will no longer be compatible with version 1 on the server, and vice versa. This is in line with [NVDA's removal of pickle](https://github.com/nvaccess/nvda/issues/19744). Version 2.x is the only version that is compatible with both protocols.</target>
+        <target>从版本 3 开始，客户端上的 RDAccess 将不再与服务器上的版本 1 兼容，反之亦然。这与 [NVDA 移除 pickle](https://github.com/nvaccess/nvda/issues/19744) 的做法一致。版本 2.x 是唯一同时兼容两种协议的版本。</target>
       </segment>
     </unit>
     <unit id="4d17984a-1fd5-493c-8b6f-99b92bf2ed31">
@@ -552,9 +552,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 35</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Updated RD Pipe dependency to version 1.2.1.</source>
-        <target>Updated RD Pipe dependency to version 1.2.1.</target>
+        <target>将 RD Pipe 依赖项更新到版本 1.2.1。</target>
       </segment>
     </unit>
     <unit id="8634c38c-8290-42c5-8a57-6c817747a32b">
@@ -562,9 +562,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 36</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Updated translations.</source>
-        <target>Updated translations.</target>
+        <target>更新翻译。</target>
       </segment>
     </unit>
     <unit id="4111d4ba-30b5-424b-bd14-e4cb6c0b88bd">
@@ -2129,18 +2129,18 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 286</note>
         <note appliesTo="source">prefix: ## </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Related Projects</source>
-        <target>Related Projects</target>
+        <target>相关项目</target>
       </segment>
     </unit>
     <unit id="b42db0ad-28c6-4230-abe5-c62d2e2c5a4e">
       <notes>
         <note appliesTo="source">line: 288</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>[nvda-rdp-linux][7] brings RDAccess to Linux, on both sides of a remote desktop connection:</source>
-        <target>[nvda-rdp-linux][7] brings RDAccess to Linux, on both sides of a remote desktop connection:</target>
+        <target>[nvda-rdp-linux][7] 将 RDAccess 引入 Linux，可在远程桌面连接的两端使用：</target>
       </segment>
     </unit>
     <unit id="a98142ec-772c-4e87-a0d8-2feabdfab05a">
@@ -2148,9 +2148,9 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 290</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>On a Linux client using FreeRDP or Remmina, you get the speech and braille of NVDA on a Windows remote system.</source>
-        <target>On a Linux client using FreeRDP or Remmina, you get the speech and braille of NVDA on a Windows remote system.</target>
+        <target>在使用 FreeRDP 或 Remmina 的 Linux 客户端上，您可获取远程 Windows 系统上 NVDA 的语音和盲文输出。</target>
       </segment>
     </unit>
     <unit id="cf9468bf-4ee6-449c-ab18-f377a8eb84dc">
@@ -2158,27 +2158,27 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
         <note appliesTo="source">line: 291</note>
         <note appliesTo="source">prefix: * </note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>On a Linux server running GNOME, Orca's speech and braille go to NVDA with RDAccess on a Windows client.</source>
-        <target>On a Linux server running GNOME, Orca's speech and braille go to NVDA with RDAccess on a Windows client.</target>
+        <target>在运行 GNOME 的 Linux 服务器上，Orca 的语音和盲文会通过 Windows 客户端上的 RDAccess 传输到 NVDA。</target>
       </segment>
     </unit>
     <unit id="800ad19b-f9c8-4962-9510-d3476348850b">
       <notes>
         <note appliesTo="source">line: 293</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>This experimental project is maintained independently of RDAccess.</source>
-        <target>This experimental project is maintained independently of RDAccess.</target>
+        <target>此实验性项目独立于 RDAccess 进行维护。</target>
       </segment>
     </unit>
     <unit id="99ac0e99-46ec-4238-a22f-ae0802cab354">
       <notes>
         <note appliesTo="source">line: 294</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Report issues with it on its own issue tracker.</source>
-        <target>Report issues with it on its own issue tracker.</target>
+        <target>请在其独立的 issue tracker 中报告相关 issue。</target>
       </segment>
     </unit>
     <unit id="86f06d0f-bb46-4120-9aab-7ca0b09d533f">
@@ -2239,7 +2239,7 @@ $(ID:f4f91571-d319-4a32-b5cc-919073baf1fa)
       <notes>
         <note appliesTo="source">line: 308</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>[7]: https://github.com/pcressant/nvda-rdp-linux</source>
         <target>[7]: https://github.com/pcressant/nvda-rdp-linux</target>
       </segment>
