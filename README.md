@@ -59,7 +59,7 @@ alpha 开发周期界面消息的翻译字符串将由 GitHub Actions 在满足�
 
 #### 注意
 
-- `version_year.version_major` 分支名称会随NVDA源代码 `version_year` 和 `version_major` 的值而变化。例：当 `version_year = 2025`、`version_major = 1` 时，该分支名为 `2025.1`。
+- `version_year.version_major` 分支名称会随[NVDA源代码](https://github.com/nvaccess/nvda/blob/master/source/buildVersion.py#L66-L67) `version_year` 和 `version_major` 的值而变化。例：当 `version_year = 2025`、`version_major = 1` 时，该分支名为 `2025.1`。
 - 为避免合并到 `Uploads` 分支时累积大量过时提交，NVDA alpha 到达下一开发周期时，该分支将从 `Uploads` 分支重新创建。
 该操作将由 GitHub Actions 在更新 alpha 周期界面消息的翻译字符串时自动完成。
 
