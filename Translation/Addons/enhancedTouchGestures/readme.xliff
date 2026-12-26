@@ -1,5 +1,5 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="zh-CN">
-  <file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/enhancedTouchGestures/bc10f1ee83aa4d3550cc384f1e8e95ecc94513d5/readme.md">
+  <file id="readme.md" original="https://raw.githubusercontent.com/kefaslungu/enhancedTouchGestures/3f0dfbbe5e85abeb42ca511b2977df5f7e9fd6e0/readme.md">
     <skeleton>
 # $(ID:9e115a5a-6eea-43dd-9fb7-5e04b30c78a9)
 
@@ -26,9 +26,22 @@ $(ID:ecceedbd-c4f1-4ac8-952c-3f6b138aa1ef)
 * $(ID:eefae056-3f75-4da9-8a71-db58592d2ebe)
 * $(ID:69bcc9c2-48fb-4615-a147-6f35ecd18ead)
 
+### $(ID:e39aaea4-76ab-4bc4-ae39-cd5d2ce68b14)
+
+$(ID:a1fcb6d1-367e-4091-b66a-0c6ea9cb7a06)
+
+* $(ID:5adfeae9-a744-4bad-86c8-c07b00fd131a)
+* $(ID:0a4d06fd-0d76-44a7-81b3-4db9f373b884)
+* $(ID:dbbaa9a0-daad-4988-bb86-18e2a41c3526)
+* $(ID:4a3d7e6e-92db-4547-b23d-7ea0c7b18116)
+* $(ID:ab7817cb-0906-4409-a546-aa6744cf88d1)
+* $(ID:59662107-2e12-4f0b-a933-6c6f8acc45be)
+* $(ID:74fdc369-1bd9-4b7f-9ff7-36f765f36739)
+* $(ID:1568ceb7-ce01-4db8-bb11-27cc13131b5d)
+
 ## $(ID:a70a6c1e-1110-4408-9786-98a2de477bfd)
 
-$(ID:5989e396-17cc-4b52-9995-fcbe21122205)
+$(ID:f15c43b2-16e8-4673-9a68-27df973e129a)
 
 $(ID:7281a5e8-a0ae-405c-8f5d-d1382290473c)
 
@@ -213,9 +226,108 @@ $(ID:6120f0c8-a73f-47ca-a9b5-4cc54f47512f)
         <target>四指下滑：读出当前应用程序的状态栏。</target>
       </segment>
     </unit>
-    <unit id="a70a6c1e-1110-4408-9786-98a2de477bfd">
+    <unit id="e39aaea4-76ab-4bc4-ae39-cd5d2ce68b14">
       <notes>
         <note appliesTo="source">line: 27</note>
+        <note appliesTo="source">prefix: ### </note>
+      </notes>
+      <segment state="initial">
+        <source>Edge gestures</source>
+        <target>Edge gestures</target>
+      </segment>
+    </unit>
+    <unit id="a1fcb6d1-367e-4091-b66a-0c6ea9cb7a06">
+      <notes>
+        <note appliesTo="source">line: 29</note>
+      </notes>
+      <segment state="initial">
+        <source>NVDA can perform different commands when touch gestures are done on or close to edges of the screen. This requires "Enable edge gestures" setting be enabled from NVDA's touch interaction settings. With edge gestures enabled:</source>
+        <target>NVDA can perform different commands when touch gestures are done on or close to edges of the screen. This requires "Enable edge gestures" setting be enabled from NVDA's touch interaction settings. With edge gestures enabled:</target>
+      </segment>
+    </unit>
+    <unit id="5adfeae9-a744-4bad-86c8-c07b00fd131a">
+      <notes>
+        <note appliesTo="source">line: 31</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>2 finger tap from bottom edge: open Start menu.</source>
+        <target>2 finger tap from bottom edge: open Start menu.</target>
+      </segment>
+    </unit>
+    <unit id="0a4d06fd-0d76-44a7-81b3-4db9f373b884">
+      <notes>
+        <note appliesTo="source">line: 32</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>2 finger double tap from bottom edge: open quick settings (Windows+A).</source>
+        <target>2 finger double tap from bottom edge: open quick settings (Windows+A).</target>
+      </segment>
+    </unit>
+    <unit id="dbbaa9a0-daad-4988-bb86-18e2a41c3526">
+      <notes>
+        <note appliesTo="source">line: 33</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>2 finger flick down near bottom edge: show desktop.</source>
+        <target>2 finger flick down near bottom edge: show desktop.</target>
+      </segment>
+    </unit>
+    <unit id="4a3d7e6e-92db-4547-b23d-7ea0c7b18116">
+      <notes>
+        <note appliesTo="source">line: 34</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>3 finger double tap from bottom edge: open notification center (Windows+N).</source>
+        <target>3 finger double tap from bottom edge: open notification center (Windows+N).</target>
+      </segment>
+    </unit>
+    <unit id="ab7817cb-0906-4409-a546-aa6744cf88d1">
+      <notes>
+        <note appliesTo="source">line: 35</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>3 finger double tap from bottom edge: move to system tray (notification area).</source>
+        <target>3 finger double tap from bottom edge: move to system tray (notification area).</target>
+      </segment>
+    </unit>
+    <unit id="59662107-2e12-4f0b-a933-6c6f8acc45be">
+      <notes>
+        <note appliesTo="source">line: 36</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>4 finger tap from bottom edge: open Task View.</source>
+        <target>4 finger tap from bottom edge: open Task View.</target>
+      </segment>
+    </unit>
+    <unit id="74fdc369-1bd9-4b7f-9ff7-36f765f36739">
+      <notes>
+        <note appliesTo="source">line: 37</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>4 finger flick right from bottom edge: switch to next virtual desktop.</source>
+        <target>4 finger flick right from bottom edge: switch to next virtual desktop.</target>
+      </segment>
+    </unit>
+    <unit id="1568ceb7-ce01-4db8-bb11-27cc13131b5d">
+      <notes>
+        <note appliesTo="source">line: 38</note>
+        <note appliesTo="source">prefix: * </note>
+      </notes>
+      <segment state="initial">
+        <source>4 finger flick left from bottom edge: switch to previous virtual desktop.</source>
+        <target>4 finger flick left from bottom edge: switch to previous virtual desktop.</target>
+      </segment>
+    </unit>
+    <unit id="a70a6c1e-1110-4408-9786-98a2de477bfd">
+      <notes>
+        <note appliesTo="source">line: 40</note>
         <note appliesTo="source">prefix: ## </note>
       </notes>
       <segment state="final">
@@ -223,18 +335,18 @@ $(ID:6120f0c8-a73f-47ca-a9b5-4cc54f47512f)
         <target>语音设置模式</target>
       </segment>
     </unit>
-    <unit id="5989e396-17cc-4b52-9995-fcbe21122205">
+    <unit id="f15c43b2-16e8-4673-9a68-27df973e129a">
       <notes>
-        <note appliesTo="source">line: 29</note>
+        <note appliesTo="source">line: 42</note>
       </notes>
-      <segment state="final">
-        <source>You can use this mode to quickly change synthesizer settings such as choosing a voice and changing volume. In this mode, use two finger flick left or right to move between synth settings and use two finger flick up and down gestures to change values. This gestures mirrors that of synth settings ring commands on the keyboard.</source>
-        <target>您可以在此模式下快速更改语音合成器设置，例如选择语音和调节音量。在此模式下，使用两个手指向左或向右滑动以在合成器设置之间切换，然后使用两个手指向上和向下清扫来更改相应设置的值。该手势对应于键盘上的语音循环切换。</target>
+      <segment state="initial">
+        <source>You can use this mode to quickly change synthesizer settings such as choosing a voice and changing volume. In this mode, use two finger flick left or right to move between synth settings, two finger flick up and down gestures to change values, and 3 finger flick up and down to change settings in larger increments. This gestures mirrors that of synth settings ring commands on the keyboard.</source>
+        <target>You can use this mode to quickly change synthesizer settings such as choosing a voice and changing volume. In this mode, use two finger flick left or right to move between synth settings, two finger flick up and down gestures to change values, and 3 finger flick up and down to change settings in larger increments. This gestures mirrors that of synth settings ring commands on the keyboard.</target>
       </segment>
     </unit>
     <unit id="7281a5e8-a0ae-405c-8f5d-d1382290473c">
       <notes>
-        <note appliesTo="source">line: 31</note>
+        <note appliesTo="source">line: 44</note>
       </notes>
       <segment state="final">
         <source>For a list of changes made between each add-on releases, refer to [changelogs for add-on releases][1] document.</source>
@@ -243,7 +355,7 @@ $(ID:6120f0c8-a73f-47ca-a9b5-4cc54f47512f)
     </unit>
     <unit id="6120f0c8-a73f-47ca-a9b5-4cc54f47512f">
       <notes>
-        <note appliesTo="source">line: 33</note>
+        <note appliesTo="source">line: 46</note>
       </notes>
       <segment state="final">
         <source>[1]: https://github.com/kefaslungu/enhancedTouchGestures/blob/main/changes.md</source>

@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-21 03:49+0000\n"
-"PO-Revision-Date: 2026-12-21 12:44\n"
+"POT-Creation-Date: 2026-12-25 22:18+0000\n"
+"PO-Revision-Date: 2026-12-26 11:30\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -35,7 +35,7 @@ msgid "You are using a portable copy of NVDA and the device supports touch inter
 msgstr "您正在使用 NVDA 便携版，该设备支持触摸交互。必须安装 NVDA 才能使用插件功能。"
 
 #. Translators: The name of a touch mode.
-#: addon\globalPlugins\enhancedTouchGestures.py:44
+#: addon\globalPlugins\enhancedTouchGestures.py:45
 msgid "synth settings mode"
 msgstr "合成器设置模式"
 
@@ -43,19 +43,59 @@ msgstr "合成器设置模式"
 #. Add-on summary/title, usually the user visible name of the add-on
 #. Translators: Summary/title for this add-on
 #. to be shown on installation and add-on information found in add-on store
-#: addon\globalPlugins\enhancedTouchGestures.py:56 buildVars.py:21
+#: addon\globalPlugins\enhancedTouchGestures.py:68 buildVars.py:21
 msgid "Enhanced Touch Gestures"
 msgstr "触摸屏手势增强"
 
 #. Translators: input help message for Enhanced touch Gestures command.
-#: addon\globalPlugins\enhancedTouchGestures.py:155
+#: addon\globalPlugins\enhancedTouchGestures.py:167
 msgid "Emulates pressing tab on the system keyboard"
 msgstr "在系统键盘上模拟按下 Tab 键"
 
 #. Translators: input help message for Enhanced touch Gestures command.
-#: addon\globalPlugins\enhancedTouchGestures.py:163
+#: addon\globalPlugins\enhancedTouchGestures.py:175
 msgid "Emulates pressing shift+tab on the system keyboard"
 msgstr "在系统键盘上模拟按下 Shift+Tab 键"
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:239
+msgid "Opens the start menu"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:247
+msgid "Opens Task View"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:255
+msgid "go to next virtual desktop"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:263
+msgid "Go to previous virtual desktop"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:272
+msgid "Opens action center"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:280
+msgid "Opens the notifications center"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:288
+msgid "Shows the desktop"
+msgstr ""
+
+#. Translators: input help message for Enhanced touch Gestures command.
+#: addon\globalPlugins\enhancedTouchGestures.py:296
+msgid "Shows the notifications area"
+msgstr ""
 
 #. Add-on description
 #. Translators: Long description to be shown for this add-on on add-on information from add-on store
@@ -66,6 +106,8 @@ msgstr "此插件为 NVDA 提供了额外的触摸屏手势，包括读出焦点
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
-msgid "* NVDA 2026.3.3 or later is required."
-msgstr "* 需要 NVDA 2026.3.3 或更高版本。"
+msgid "* NVDA 2026.3.3 or later is required.\n"
+"* Added a collection of edge gestures (performed on or close to the edge of the screen), including bottom edge gestures such as opening Start menu (two finger tap), switching virtual desktops (four finger flick left/right), and opening quick settings (two finger double tap).\n"
+"* Added three finger flick up and down gestures to synth settings mode to change the selected setting in larger increments."
+msgstr ""
 
