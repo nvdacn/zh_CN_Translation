@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvda\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 13:32+0000\n"
-"PO-Revision-Date: 2026-12-16 15:35+0800\n"
+"PO-Revision-Date: 2026-12-26 08:52+0800\n"
 "Last-Translator: 完美很难 <1872265132@qq.com>\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -4329,7 +4329,7 @@ msgstr ""
 #. Translators: Reported when the control does not support selecting text with routing keys.
 #: globalCommands.py:4426
 msgid "Unable to select text in this control"
-msgstr ""
+msgstr "无法在此控件中选择文本"
 
 #. Translators: Input help mode message for a braille command.
 #: globalCommands.py:4433
@@ -10402,10 +10402,8 @@ msgstr "克什米尔语 1 级盲文"
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
 #: brailleTables\__tables.py:423
-#, fuzzy
-#| msgid "No braille"
 msgid "Kyrgyz braille"
-msgstr "无点显器"
+msgstr "吉尔吉斯语盲文"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -10957,7 +10955,7 @@ msgstr "乌克兰语文学盲文（详细）"
 #. braille settings dialog.
 #: brailleTables\__tables.py:790
 msgid "Ukrainian braille with European letters"
-msgstr ""
+msgstr "乌克兰语盲文（带欧洲字母）"
 
 #. Translators: The name of a braille table displayed in the
 #. braille settings dialog.
@@ -14495,12 +14493,12 @@ msgstr "复制 NVDA 用户设置成功"
 #. Translators: An error when changing whether NVDA starts automatically after signing in.
 #: gui\settingsDialogs.py:1091 gui\startupDialogs.py:150
 msgid "Unable to change the setting to start NVDA after you sign in."
-msgstr ""
+msgstr "无法更改“登录后启动 NVDA”设置。"
 
 #. Translators: An error when changing whether NVDA starts automatically on the sign-in screen.
 #: gui\settingsDialogs.py:1109
 msgid "Unable to change the setting to use NVDA during sign-in."
-msgstr ""
+msgstr "无法更改“在欢迎界面启用 NVDA”设置。"
 
 #. Translators: A value that appears in NVDA's Settings to indicate that no mirror is in use.
 #: gui\settingsDialogs.py:1136 gui\settingsDialogs.py:4050
@@ -22269,3 +22267,6 @@ msgstr "远程 NVDA 未连接"
 
 #~ msgid "Small Caps (Microsoft Word with UIA)"
 #~ msgstr "小型大写字母（仅限使用 UIA 的 Microsoft Word）"
+
+#~ msgid "Increase the magnification level"
+#~ msgstr "提高放大级别"
