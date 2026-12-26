@@ -18112,7 +18112,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source>When Screen Curtain is enabled, some features that rely on what is literally on screen will not function.</source>
-        <target>如果启用黑屏，某些依靠屏幕显示内容而执行的动作将不可用。</target>
+        <target>如果开启黑屏，某些依靠屏幕显示内容而执行的动作将不可用。</target>
       </segment>
     </unit>
     <unit id="fa989819-1408-40e0-9c30-9a097d0f849e">
@@ -18137,18 +18137,18 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       <notes>
         <note appliesTo="source">line: 1651</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>NVDA's [Magnifier](#Magnifier) is turned off while Screen Curtain is enabled, and is turned back on when Screen Curtain is disabled.</source>
-        <target>NVDA's [Magnifier](#Magnifier) is turned off while Screen Curtain is enabled, and is turned back on when Screen Curtain is disabled.</target>
+        <target>NVDA 的[放大镜](#Magnifier)会在黑屏开启时关闭，并在黑屏关闭时重新开启。</target>
       </segment>
     </unit>
     <unit id="aff990f2-f386-4e83-b108-388cc719ab6a">
       <notes>
         <note appliesTo="source">line: 1652</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Since the screen is black, this is not announced.</source>
-        <target>Since the screen is black, this is not announced.</target>
+        <target>由于屏幕是黑的，因此不会给出提示。</target>
       </segment>
     </unit>
     <unit id="002145a3-909c-48ef-90c3-a591cb9905a3">
@@ -18157,7 +18157,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source>Please note that while Windows Magnifier is running and inverted screen colors are being used, Screen Curtain cannot be enabled.</source>
-        <target>请注意，当启用 Windows 放大镜且使用“反色”功能时，无法启用黑屏。</target>
+        <target>请注意，当启用 Windows 放大镜且使用“反色”功能时，无法开启黑屏。</target>
       </segment>
     </unit>
     <unit id="984ce602-edc4-40d7-8262-8c79d663c251">
@@ -18258,9 +18258,9 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       <notes>
         <note appliesTo="source">line: 1670</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>The Magnifier is turned off while [Screen Curtain](#VisionScreenCurtain) is enabled, and is turned back on when Screen Curtain is disabled.</source>
-        <target>The Magnifier is turned off while [Screen Curtain](#VisionScreenCurtain) is enabled, and is turned back on when Screen Curtain is disabled.</target>
+        <target>放大镜会在[黑屏](#VisionScreenCurtain)开启时关闭，并在黑屏关闭时重新开启。</target>
       </segment>
     </unit>
     <unit id="96a940bb-9b9e-4181-8a6e-4c080c620933">
@@ -22172,7 +22172,7 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       </notes>
       <segment state="final">
         <source>Include Unicode Consortium data (including emoji) when processing characters and symbols</source>
-        <target>处理字符和符号时包含 Unicode 联盟提供的数据（包括表情符号）</target>
+        <target>处理字符和符号时包含 Unicode 联盟数据（包括表情符号）</target>
       </segment>
     </unit>
     <unit id="20f69920-da0d-4115-b0c7-44c71acb9dc2">
@@ -22188,9 +22188,9 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       <notes>
         <note appliesTo="source">line: 2347</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>These dictionaries contain descriptions for symbols (particularly emoji) that are provided by the [Unicode Consortium](https://www.unicode.org/consortium/) as part of their [Common Locale Data and Rules](http://cldr.unicode.org/).</source>
-        <target>These dictionaries contain descriptions for symbols (particularly emoji) that are provided by the [Unicode Consortium](https://www.unicode.org/consortium/) as part of their [Common Locale Data and Rules](http://cldr.unicode.org/).</target>
+        <target>这些词典包含由 [Unicode 联盟](https://www.unicode.org/consortium/) 作为其 [通用区域数据与规则](http://cldr.unicode.org/) 的一部分提供的符号（特别是表情符号）的描述。</target>
       </segment>
     </unit>
     <unit id="8280300f-a504-45d6-83fd-c3c9c8cdd0bc">
@@ -26496,18 +26496,18 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       <notes>
         <note appliesTo="source">line: 3081</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>It also moves to follow alternative cursors replacing the system cursor in specific situations such as browse mode cursor in browse mode or current subpart when navigating math content.</source>
-        <target>It also moves to follow alternative cursors replacing the system cursor in specific situations such as browse mode cursor in browse mode or current subpart when navigating math content.</target>
+        <target>还会在特定情况下跟踪替换系统光标的替代光标，例如浏览模式下的浏览模式光标，或导航数学内容时表达式的当前部分。</target>
       </segment>
     </unit>
     <unit id="e3c1f475-f0e8-4fb1-95da-d22abccf071d">
       <notes>
         <note appliesTo="source">line: 3082</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Math navigation trackinng is only supported on the web.</source>
-        <target>Math navigation trackinng is only supported on the web.</target>
+        <target>数学导航跟踪仅在网页上受支持。</target>
       </segment>
     </unit>
     <unit id="b20676a8-b2e0-4729-bca9-b85b6de21412">
@@ -35569,18 +35569,18 @@ $(ID:061d7d61-cfab-44b3-a92c-4e65cf63213b)
       <notes>
         <note appliesTo="source">line: 4588</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Most settings can be changed in configuration profiles.</source>
-        <target>Most settings can be changed in configuration profiles.</target>
+        <target>大多数设置都可在配置文件中更改。</target>
       </segment>
     </unit>
     <unit id="c028e139-b317-4222-bd6c-ef0faf42c07f">
       <notes>
         <note appliesTo="source">line: 4589</note>
       </notes>
-      <segment state="initial">
+      <segment state="final">
         <source>Settings in the following categories of [NVDA Settings](#NVDASettings) dialog apply to the entirety of NVDA: General, Privacy and Security, Magnifier, Remote Access, Math, and Add-on Store.</source>
-        <target>Settings in the following categories of [NVDA Settings](#NVDASettings) dialog apply to the entirety of NVDA: General, Privacy and Security, Magnifier, Remote Access, Math, and Add-on Store.</target>
+        <target>但 [NVDA 设置](#NVDASettings)对话框中下列类别的设置适用于整个 NVDA：常规、隐私和安全、放大镜、远程访问、数学以及插件商店。</target>
       </segment>
     </unit>
     <unit id="f1ad1123-5c11-468a-a1af-ca0f439b9fe3">
